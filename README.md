@@ -34,7 +34,7 @@ File `dashboard_data.csv`, `inference_data.csv`, `encoder.pkl`, dan `student_dro
 
 ## Menjalankan aplikasi Streamlit
 
-Gunakan **Python 3.10** agar sesuai dengan lingkungan yang dipakai untuk membuat artefak model.
+Untuk menjalankan notebook dan app secara lokal, gunakan **Python 3.10**, sesuai lingkungan yang dipakai untuk membuat artefak model. Untuk deploy di Streamlit Community Cloud, pilih **Python 3.12** pada Advanced settings. Versi `pandas` dan `scikit-learn` di requirements ini menyediakan dukungan/wheel untuk Python 3.12, tetapi bukan Python 3.14; di Python 3.14 proses deploy dapat mencoba membangun paket dari source.
 
 ```bash
 python -m venv .venv
@@ -58,3 +58,5 @@ streamlit run app.py
 ```
 
 Pastikan `student_dropout_model.pkl` berada satu folder dengan `app.py`. Path model di aplikasi sudah dihitung relatif terhadap lokasi `app.py`, sehingga aplikasi tetap dapat dijalankan dari working directory lain.
+
+Jika app sudah dibuat menggunakan versi Python yang keliru, Community Cloud tidak mengganti versi Python pada app yang sama; buat deployment ulang dengan versi Python yang sesuai. Lihat [panduan versi Python Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/upgrade-python).
