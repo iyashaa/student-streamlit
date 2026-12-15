@@ -4,7 +4,7 @@ Proyek akhir untuk membantu **Jaya Jaya Institut** mengenali mahasiswa yang beri
 
 ## Demo
 
-- **Aplikasi prediksi:** [Dropout Risk Assessment](https://dropout-risk-assessment.streamlit.app/)
+- **Aplikasi prediksi:** [Dropout Risk Assessment](https://student-predapp.streamlit.app/)
 - **Dashboard monitoring:** [Jaya Jaya Institut Student Dashboard](https://datastudio.google.com/reporting/99dee4aa-46c2-4b99-adee-6d624a222f3e/page/QYbtF)
 
 ## Preview dashboard
