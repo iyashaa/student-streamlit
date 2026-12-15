@@ -1,1 +1,1 @@
-# student-streamlit
+App Streamlit For Student Prediction
