@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import time
-from pathlib import Path
 from joblib import load
 
 st.set_page_config(
@@ -11,14 +10,12 @@ st.set_page_config(
 )
 
 THRESHOLD = 0.5
-PROJECT_DIR = Path(__file__).resolve().parent
-MODEL_PATH = PROJECT_DIR / "student_dropout_model.pkl"
 
 # Load Artifacts
 @st.cache_resource
 def load_artifacts():
     try:
-        bundle = load(MODEL_PATH)
+        bundle = load("student_dropout_model.pkl")
         model = bundle['model']
         y_le = bundle['label_encoder']
         return model, y_le
