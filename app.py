@@ -11,7 +11,8 @@ st.set_page_config(
 )
 
 THRESHOLD = 0.5
-MODEL_PATH = Path(__file__).resolve().parent / "student_dropout_model.pkl"
+PROJECT_DIR = Path(__file__).resolve().parent
+MODEL_PATH = PROJECT_DIR / "student_dropout_model.pkl"
 
 # Load Artifacts
 @st.cache_resource
